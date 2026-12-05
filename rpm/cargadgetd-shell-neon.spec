@@ -2,7 +2,7 @@
 
 Name:           cargadgetd-shell-neon
 Version:        0.0.1
-Release:        1
+Release:        2
 Summary:        Cargadgetd neon home shell
 Group:          Applications/System
 License:        MIT
@@ -10,13 +10,9 @@ Source0:        %{name}-%{version}.tar.bz2
 BuildRequires:  golang
 BuildRequires:  gcc
 Requires:       cargadgetd-plugin-maps
-Requires:       cargadgetd-plugin-music
-Requires:       cargadgetd-plugin-area
-Requires:       cargadgetd-plugin-sats
 
 %description
-Drive chrome, app launcher, and on-screen log. The drive view composites
-maps, music, area, and sats.
+Neon shell babyyyyyyy
 
 
 %prep
